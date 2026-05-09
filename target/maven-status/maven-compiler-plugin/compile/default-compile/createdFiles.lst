@@ -1,0 +1,8 @@
+endToEndSelenium\AbstractComponents\AbstractComponent.class
+endToEndSelenium\pageObjects\ConfirmationPage.class
+endToEndSelenium\pageObjects\LandingPage.class
+endToEndSelenium\pageObjects\ProductCatalogue.class
+endToEndSelenium\pageObjects\OrdersPage.class
+endToEndSelenium\pageObjects\CartPage.class
+endToEndSelenium\pageObjects\CheckoutPage.class
+endToEndSelenium\resources\ExtentReporterNG.class
