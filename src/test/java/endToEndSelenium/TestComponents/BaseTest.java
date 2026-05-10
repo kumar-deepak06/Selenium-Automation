@@ -28,7 +28,7 @@ import endToEndSelenium.pageObjects.LandingPage;
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class BaseTest {
-	
+	//Testing github webhook integration with jenkins
 	public WebDriver driver;
 	public LandingPage landingPage;
 	
